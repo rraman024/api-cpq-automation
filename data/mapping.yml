@@ -1,0 +1,118 @@
+# ---------- Storage & Appliance basics ----------
+I_DriveType: "SG_appliance.value"
+I_Model: "SG_Model.value"
+I_Qty: "SG_qty"
+I_NetworkPorts: "SG_networkPorts.value"
+
+# ---------- Storage Node Ports: Pair 1 ----------
+I_Port 1: "SG_Port_Ppair1.value"
+I_Type 1: "SG_type_Ppair1.value"
+I_Length 1: "SG_lengthMeters_Ppair1.value"
+I_SFP 1: "SG_SFP_Ppair1"
+
+# ---------- Storage Node Ports: Pair 2 ----------
+I_Port 2: "SG_port_Ppair2.value"
+I_Type 2: "SG_type_Ppair2.value"
+I_Length 2: "SG_lengthMeters_Ppair2.value"
+I_SFP 2: "SG_SFP_Ppair2"
+
+# ---------- Load Balancer model/appliance ----------
+I_LBModel: "SG_LB_Model.value"
+I_LBAppliance: "SG_LB_appliance.value"
+I_LBQty: "SG_LB_qty"
+
+# ---------- Load Balancer Ports: Pair 1 ----------
+I_LBPort 1: "SG_LB_Port_Ppair1.value"
+I_LBType 1: "SG_LB_type_Ppair1.value"
+I_LBLength 1: "SG_LB_lengthMeters_Ppair1.value"
+I_LBSFP 1: "SG_LB_SFP_Ppair1"
+
+# ---------- Load Balancer Ports: Pair 2 ----------
+I_LBPort 2: "SG_LB_port_Ppair2.value"
+I_LBType 2: "SG_LB_type_Ppair2.value"
+I_LBLength 2: "SG_LB_lengthMeters_Ppair2.value"
+I_LBSFP 2: "SG_LB_SFP_Ppair2"
+
+# -------- Same as Port Pair flags (BOOLEAN – NO .value) --------
+I_LBSame as Port Pair 1: "SG_LB_sameAsPortPair1"
+I_Same as Port Pair 1: "SG_sameAsPortPair1"
+
+# ---------- Licensing (Software Feature) ----------
+I_License Type: "SG_SF_licenseType.value"
+I_Buy: "SG_SF_buy.value"
+I_TB: "SG_SF_New_tB"
+I_NewLicTerm: "SG_SF_New_termMonths"
+
+# -------- LSC Partner Support (BOOLEAN – FIXED) --------
+I_LSCPartnerSupport: "sgLSCPartnerSupport"
+
+# ---------- Services ----------
+# BOOLEAN – FIXED (no .value)
+I_SupportEdge Services: "svc_supportEdgeServices"
+
+I_Offerings: "svc_serviceType_SES.value"
+I_Term: "svc_SES_Term"
+I_HW Service Level Upgrade: "svc_serviceLevelUpgrade_HW.value"
+I_Non-Returnable Drives: "svc_nonReturnableDiskSelected"
+
+# Nested dropdown (value.value) – CORRECT
+I_PS Deployment: "svc_pSDeployment::nested"
+
+# BOOLEAN
+I_PSManager: "svc_pSProjectManager"
+I_PS_Days: "svc_PSPMdays"
+
+# ---------- Opportunity / Access ----------
+I_Access: "productAccessCatalog"
+
+# ---------- Expansion Shelf ----------
+I_Exp Shelf: "SG_Shelf_AS.value"
+I_Exp Qty: "SG_qty_AS"
+
+# ---------- Add Capacity / Licensing ----------
+I_Existing TB: "SG_SF_AddCap_existingTB"
+I_New TB: "SG_SF_AddCap_newTB"
+I_NewLicSoftware Support: "SG_SF_New_softwareSupport"
+I_AddCapSoftware Support: "SG_SF_AddCap_softwareSupport"
+I_AddCapTerm: "SG_SF_AddCap_termMonths"
+
+# ---------- Services (continued) ----------
+I_Show LSC Partner Offerings: "svc_showPartnerSelect.value"
+I_Response Time Included: "svc_serviceLevelIncluded_SES.value"
+I_Override: "svc_overrideServiceLevel"
+I_Non-Returnable Hardware: "svc_NRE"
+
+# Training
+I_Training Units: "svc_trainingSelected"
+I_Tunits: "svc_trainingUnits"
+I_TU Country: "svc_trainingCountryMenu.value"
+I_Advisor Plus: "svc_SES_AdvisorPlus"
+
+I_SGSTARTER Package: "starterPackage_SGrid"
+I_SP Country: "starterPackageCountry_Sgrid.value"
+I_Protect for Govt: "sGrid_protectForGovt"
+
+# ---------- Professional Services (General) ----------
+I_PSCountry: "svc_pSCountryMenu::nested"
+I_StorageGRID Expansion: "psExpansionPartCheckbox"
+
+# ---------- Professional Services (Expansion Parts) ----------
+# (intentionally commented – not part of current automation scope)
+#I_PS-RDSP-SG-EXP-SITE: "PS-RDSP-SG-EXP-SITE"
+#I_PS-RDSP-SG-EXP-NEWSITE: "PS-RDSP-SG-EXP-NEWSITE"
+#I_PS-RDSP-SG-IMPL-LINUX: "PS-RDSP-SG-IMPL-LINUX"
+#I_PS-RDSP-SG-IMPL-SNODE: "PS-RDSP-SG-IMPL-SNODE"
+#I_PS-RDSP-SG-IMPL-ADV: "PS-RDSP-SG-IMPL-ADV"
+#I_PS-RDSP-SG-IMPL-APP: "PS-RDSP-SG-IMPL-APP"
+#I_PS-RDSP-SG-EXP-STORAGE: "PS-RDSP-SG-EXP-STORAGE"
+
+# ---------- Professional Services (New Grid Implementation) ----------
+#I_StorageGRID Implementation: "psNewGridPartCheckboxtrue"
+#I_PS-RDSP-SG-IMPL-SITE: "PS-RDSP-SG-IMPL-SITE"
+#I_ImpPS-RDSP-SG-IMPL-LINUX: "PS-RDSP-SG-IMPL-LINUX"
+#I_ImpPS-RDSP-SG-IMPL-SNODE: "PS-RDSP-SG-IMPL-SNODE"
+#I_ImpPS-RDSP-SG-IMPL-ADV: "PS-RDSP-SG-IMPL-ADV"
+#I_ImpPS-RDSP-SG-IMPL-APP: "PS-RDSP-SG-IMPL-APP"
+#I_PS Implementation Services Qty: "pSImplementationPartQty"
+
+# ====================================================

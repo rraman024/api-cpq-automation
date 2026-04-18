@@ -1,0 +1,4 @@
+bom:
+  path: "_bom.items"
+  partField: "partDisplayNumber"
+  qtyField: "quantity"
